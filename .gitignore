@@ -1,0 +1,31 @@
+# Variáveis de ambiente (contém chaves de API)
+.env
+.env.local
+.env.*.local
+
+# Ambiente virtual
+venv/
+env/
+ENV/
+
+# Cache do Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+
+# Arquivos temporários
+*.log
+.pytest_cache/
